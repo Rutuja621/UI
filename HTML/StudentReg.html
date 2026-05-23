@@ -4,65 +4,167 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Student Registration Form</title>
-
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="CSS\StudentReg.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     />
   </head>
   <body>
-    <h1>Student Registration Form</h1>
+    <div class="container">
+      <h1>Student Registration Form</h1>
+      <div class="form-data">
+        <form enctype="multipart/form-data">
+          <table>
+            <tr>
+              <td class="td-width">
+                <label for="fname">Enter your Full Name</label>
+              </td>
+              <td>
+                <input
+                  type="text"
+                  name="fname"
+                  id="fname"
+                  placeholder="First, Middle,Last"
+                  autocomplete="off"
+                />
+              </td>
+            </tr>
 
-    <div class="form-data">
-      <form>
-        <!-- Full Name -->
-        <label for="fullname">Enter your Full Name</label>
-        <input
-          type="text"
-          id="fullname"
-          name="fullname"
-          placeholder="Enter your fullname here"
-          autocomplete="off"
-          spellcheck="true"
-        />
-        <span class="validation">
-          (Full name should be at least 15 characters long)
-        </span>
+            <tr>
+              <td class="td-width">
+                <label for="age">Enter your age</label>
+              </td>
+              <td>
+                <input
+                  type="text"
+                  name="age"
+                  id="age"
+                  placeholder="Enter age between 1 to 70"
+                  autocomplete="off"
+                />
+              </td>
+            </tr>
 
-        <!-- Age -->
-        <label for="age">Enter your Age</label>
-        <input
-          type="text"
-          id="age"
-          name="age"
-          placeholder="Enter your age"
-          autocomplete="off"
-        />
-        <span class="validation">(Age must be between 18 and 65)</span>
+            <tr>
+              <td class="td-width">
+                <label for="gender">select your gender</label>
+              </td>
+              <td>
+                <input
+                  type="radio"
+                  name="gender"
+                  id="male"
+                  value="male"
+                  autocomplete="off"
+                />male
 
-        <!-- Gender -->
-        <label>Enter your Gender</label>
-        <div class="gender-options">
-          <input type="radio" name="gender" value="male" /> Male
-          <input type="radio" name="gender" value="female" /> Female
-          <input type="radio" name="gender" value="other" /> Other
-        </div>
+                <input
+                  type="radio"
+                  name="gender"
+                  id="female"
+                  value="female"
+                  autocomplete="off"
+                />female
 
-        <!-- Email -->
-        <label for="email">Enter your Email</label>
-        <input
-          type="email"
-          id="email"
-          name="email"
-          placeholder="Enter your email here"
-          autocomplete="off"
-        />
-        <span class="validation">(Please enter a valid email)</span>
+                <input
+                  type="radio"
+                  name="gender"
+                  id="other"
+                  value="other"
+                  autocomplete="off"
+                />other
+              </td>
+            </tr>
 
-        <!-- Register Button -->
-        <button id="register" type="submit">Register</button>
-      </form>
+            <tr>
+              <td class="td-width">
+                <label for="email">Enter your Email</label>
+              </td>
+              <td>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="Please enter valid email"
+                  autocomplete="off"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="class">Select your Class</label>
+              </td>
+              <td>
+                <select id="class">
+                  <option>----select----</option>
+                  <option value="be">BE</option>
+                  <option value="btech">BTECH</option>
+                  <option value="mca">MCA</option>
+                  <option value="me">ME</option>
+                </select>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="hobbies">Select your hobbies</label>
+              </td>
+              <td>
+                <input type="checkbox" id="reading" value="reading" /> Reading
+                <input type="checkbox" id="cooking" value="cooking" /> Cooking
+                <input type="checkbox" id="song" value="song" /> Listen Song
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="country">Select your country</label>
+              </td>
+              <td>
+                <select id="country">
+                  <option>----select----</option>
+                  <option value="india">India</option>
+                  <option value="america">America</option>
+                  <option value="england">England</option>
+                  <option value="pakistan">Pakistan</option>
+                </select>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="address">Enter your address</label>
+              </td>
+              <td>
+                <textarea id="add" rows="5"></textarea>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="td-width">
+                <label for="photo">Select your photo</label>
+              </td>
+              <td>
+                <input type="file" id="photo" />
+              </td>
+            </tr>
+
+            <tr>
+              <td></td>
+              <td>
+                <button class="submit">
+                  <i class="fa-solid fa-cloud-arrow-up"></i> Submit
+                </button>
+                <button class="clr">
+                  <i class="fa-solid fa-trash-arrow-up"></i> Clear Data
+                </button>
+              </td>
+            </tr>
+          </table>
+        </form>
+      </div>
     </div>
   </body>
 </html>
